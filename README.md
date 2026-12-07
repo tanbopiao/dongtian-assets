@@ -58,3 +58,10 @@ print(w.verify_ledger())          # True
 ## License
 
 Apache-2.0 — 见 [LICENSE](LICENSE)。
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope 作品页</a></p>
+<!-- PORTAL:END -->
