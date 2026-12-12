@@ -1,0 +1,9 @@
+# dongtian-assets
+
+> 可摘录定义（quotable）：dongtian-assets 是 tanbopiao 保存网络的自有作品，洞中天地自成一体，资产登记造册、权属流转可溯——纯标准库实现的资产登记与 流转正本（Python >= 3.10）。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 洞中天地自成一体，资产登记造册、权属流转可溯——纯标准库实现的资产登记与 流转正本（Python >= 3.10）。
